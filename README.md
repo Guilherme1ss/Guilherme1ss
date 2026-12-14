@@ -1,55 +1,50 @@
-<h1 align="center">Olá, eu sou o Guilherme Ferreira 👋</h1>
+### Oi, eu sou o Guilherme 👋
 
-<p align="center">
-  <b>Analista de Dados &amp; BI</b> · Dados aplicados ao negócio: Planejamento Comercial, CRM, Automação e IA<br>
-  Power BI • SQL • BigQuery • Python • DAX
-</p>
+Trabalho com dados: Power BI, SQL e Python. Se um relatório dá trabalho manual toda semana, eu provavelmente estou tentando automatizar.
 
-<p align="center">
-  <a href="https://br.linkedin.com/in/guilherme-ferreira-0a38aa113" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:guilherme.ferreira1ss@gmail.com"><img src="https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-em%20breve-6e7681?style=for-the-badge" alt="Portfólio em breve">
-</p>
+```python
+guilherme = {
+    "trabalho": "dados de estoque e vendas em Planejamento Comercial",
+    "stack": ["Power BI", "DAX", "Power Query", "SQL", "BigQuery", "Python", "Excel"],
+    "formacao": ["MBA em Business Intelligence", "Engenharia da Computação"],
+    "projeto_paralelo": "TremaHub",
+    "maior_ganho_recente": "processo de ~1 dia rodando em ~2 horas com Python",
+}
+```
 
-## Sobre mim
+#### 🔧 No que eu mexo
 
-Transformo dados em decisões de negócio. Hoje sou **Analista de Planejamento Comercial Pleno** em um grupo de concessionárias de veículos, onde trabalho com dashboards de estoque e vendas, análises de performance e automação de relatórios. Antes, no mesmo grupo, fui **Analista de CRM Pleno**, com foco em performance de canais digitais e auditoria de CRM.
+- Dashboards em Power BI no formato PBIP, versionados no Git
+- Consultas SQL em BigQuery para montar as bases dos relatórios
+- Scripts Python que geram relatórios em PDF e rascunhos de e-mail sozinhos
+- Apps pequenos para resolver problemas meus, como o controle financeiro abaixo
 
-- 📊 Dashboards em Power BI que permitem ir do indicador até o detalhe linha a linha
-- 🗄️ Consultas SQL em BigQuery para montar bases confiáveis a partir do data lake
-- ⚙️ Automação com Python: um processo que levava cerca de **1 dia** passou a levar **cerca de 2 horas**
-- 🤖 IA aplicada a análise de dados e automação de rotinas
-- 🚀 Sócio-fundador da **TremaHub**, empresa de tecnologia, em paralelo ao trabalho
+#### 📌 Projetos
 
-## Formação
+| Projeto | O que é | Stack |
+|---|---|---|
+| [controle-financeiro](https://github.com/Guilherme1ss/controle-financeiro) | PWA para cartões, faturas, parcelas e metas, que funciona offline · [abrir](https://guilherme1ss.github.io/controle-financeiro/) | JavaScript |
+| [Bot_Probabilidade_ECV](https://github.com/Guilherme1ss/Bot_Probabilidade_ECV) | Bot que coleta probabilidades do EC Vitória por scraping e posta duas vezes por dia | Python |
+| [Coluna_txt](https://github.com/Guilherme1ss/Coluna_txt) | Converte colunas de Excel ou texto colado em TXT, já limpo e normalizado | Python, Streamlit |
+| [agendae](https://github.com/Guilherme1ss/agendae) | App de agendamentos com login, painel e reservas | Next.js, TypeScript |
 
-- 🎓 MBA em Business Intelligence (UniAmérica, 2026)
-- 🎓 Engenharia da Computação e Ciência e Tecnologia
-
-## Ferramentas
+#### 🛠️ Ferramentas
 
 <p>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square" alt="DAX">
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-## Projetos em destaque
-
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| [Controle Financeiro](https://github.com/Guilherme1ss/controle-financeiro) | App web (PWA) para controlar cartões, faturas, parcelas, orçamentos e metas, que funciona offline · [abrir o app](https://guilherme1ss.github.io/controle-financeiro/) | JavaScript, PWA |
-| [Bot de Probabilidades do EC Vitória](https://github.com/Guilherme1ss/Bot_Probabilidade_ECV) | Coleta estatísticas por web scraping e publica atualizações automáticas duas vezes por dia | Python, web scraping, API |
-| [Coluna TXT](https://github.com/Guilherme1ss/Coluna_txt) | Converte colunas de Excel ou texto colado em TXT, com normalização e limpeza dos dados | Python, pandas, Streamlit |
-| [Agendaê](https://github.com/Guilherme1ss/agendae) | App de agendamentos com login, painel e reservas | Next.js, TypeScript |
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Guilherme1ss&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme1ss&layout=compact&langs_count=6&theme=dark&hide_border=true" alt="Linguagens mais usadas">
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Guilherme1ss&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme1ss&layout=compact&langs_count=6&theme=dark&hide_border=true" alt="Linguagens mais usadas">
 </p>
 
 <picture>
@@ -57,3 +52,5 @@ Transformo dados em decisões de negócio. Hoje sou **Analista de Planejamento C
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
   <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
 </picture>
+
+📫 [LinkedIn](https://br.linkedin.com/in/guilherme-ferreira-0a38aa113) · [e-mail](mailto:guilherme.ferreira1ss@gmail.com) · portfólio em breve
