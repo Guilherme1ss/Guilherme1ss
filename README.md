@@ -1,42 +1,63 @@
-## Olá, meu nome é Guilherme Ferreira, seja bem vindo(a) ao meu perfil!
-💻☕ Dev Jr.
+### Oi, eu sou o Guilherme 👋
 
-📚 Formado em Engenharia da Computação e Ciência e Tecnologia 🎓
+Trabalho com dados em Planejamento Comercial: Power BI, SQL e Python. Se um relatório dá trabalho manual toda semana, eu provavelmente estou tentando automatizar.
 
-*“The people who are crazy enough to think they can change the world are the ones who do.”* - __Steve Jobs__
-<div align="center">
-<div>
-<a href="https://github.com/Guilherme1ss">
-<img src="https://64.media.tumblr.com/51015ec638a516f7f7d353ca198a5091/tumblr_pdbo9wBAe11xd0gvgo1_1280.gifv" alt="Rick and Morty Gif" href="#">
-</div><br><br>
+```python
+guilherme = {
+    "stack": ["Power BI", "DAX", "Power Query", "SQL", "BigQuery", "Python", "Excel"],
+    "formacao": ["MBA em BI (UniAmérica)", "Eng. da Computação (UniAmérica)", "Ciência e Tecnologia (UFBA)"],
+    "projeto_paralelo": "TremaHub",
+}
+```
 
-  <a href="https://github.com/Guilherme1ss">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Guilherme1ss&show_icons=true&include_all_commits=true&theme=dark&hide_border=false"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme1ss&layout=compact&langs_count=7&theme=dark"/>
-</div>
-<div align="center" style="display: inline_block"><br>
-  <img align="center" alt="Guilherme-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Guilherme-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Guilherme-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Guilherme-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Guilherme-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Guilherme-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Guilherme-C++" height="30" width="28" src="https://user-images.githubusercontent.com/42747200/46140125-da084900-c26d-11e8-8ea7-c45ae6306309.png">
-</div>
-  
-  ##
- 
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/guilherme-ferreira-0a38aa113/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:guilherme.ferreira1ss@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/guilherme_fsantoss/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
+<p align="center">
+  <img width="320" src="assets/rick-and-morty.gif" alt="Gif de Rick and Morty">
+</p>
 
-<div>
-  <picture align="center">
+#### 📌 Projetos
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 🔒 Dashboards como código | Power BI em PBIP versionado no Git, com consultas BigQuery no modelo e layout desenhado no Figma | Power BI, DAX, SQL |
+| 🔒 Relatórios por e-mail | Gera PDF e Excel a partir do BigQuery e deixa os rascunhos prontos no Outlook, um geral e um por regional | Python, SQL |
+| 🔒 Motor de indicador | Reconstrói o histórico semanal de um indicador e confere o resultado contra a planilha oficial | Python, BigQuery |
+| 🔒 Resumo semanal em HTML | Dashboard de vendas e estoque em um único arquivo, que abre com duplo clique | Python, HTML |
+| 🔒 App de automação | App desktop que automatiza cadastros e importações num sistema web, com instalador sem admin | Python, PowerShell |
+| 🔒 Vaults para IA | Vaults do Obsidian que agentes de IA leem antes de trabalhar, com verificador de links e estrutura | Obsidian, Python |
+| 🔒 Painel de agentes | App local que mostra ao vivo o grafo de agentes e servidores MCP | Node.js, Cytoscape |
+| [controle-financeiro](https://github.com/Guilherme1ss/controle-financeiro) | PWA offline para cartões, faturas e metas · [abrir](https://guilherme1ss.github.io/controle-financeiro/) | JavaScript |
+| [Bot_Probabilidade_ECV](https://github.com/Guilherme1ss/Bot_Probabilidade_ECV) | Coleta probabilidades do EC Vitória por scraping e posta duas vezes por dia | Python |
+| [Coluna_txt](https://github.com/Guilherme1ss/Coluna_txt) | Converte colunas de Excel em TXT limpo e normalizado | Python, Streamlit |
+
+🔒 = repositório privado
+
+#### 🛠️ Ferramentas
+
+<p>
+  <picture><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"></picture>
+  <picture><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"></picture>
+  <picture><img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"></picture>
+  <picture><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></picture>
+  <picture><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"></picture>
+  <picture><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"></picture>
+  <picture><img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"></picture>
+  <picture><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></picture>
+  <picture><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></picture>
+  <picture><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"></picture>
+  <picture><img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian"></picture>
+  <picture><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"></picture>
+  <picture><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></picture>
+</p>
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Guilherme1ss&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme1ss&layout=compact&langs_count=6&theme=dark&hide_border=true" alt="Linguagens mais usadas">
+</p>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
+  <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
 </picture>
 
-</div>
+📫 [LinkedIn](https://br.linkedin.com/in/guilherme-ferreira-0a38aa113) · [e-mail](mailto:guilherme.ferreira1ss@gmail.com) · portfólio em breve
