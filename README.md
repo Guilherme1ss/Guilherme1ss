@@ -11,7 +11,7 @@ guilherme = {
 ```
 
 <p align="center">
-  <img width="320" src="https://64.media.tumblr.com/51015ec638a516f7f7d353ca198a5091/tumblr_pdbo9wBAe11xd0gvgo1_1280.gifv" alt="Gif de Rick and Morty">
+  <img width="320" src="assets/rick-and-morty.gif" alt="Gif de Rick and Morty">
 </p>
 
 #### 📌 Projetos
