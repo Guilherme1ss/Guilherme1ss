@@ -2,6 +2,8 @@
 
 Trabalho com dados em Planejamento Comercial: Power BI, SQL e Python. Se um relatório dá trabalho manual toda semana, eu provavelmente estou tentando automatizar.
 
+🌐 **Portfólio:** [guilherme1ss.github.io](https://guilherme1ss.github.io)
+
 ```python
 guilherme = {
     "stack": ["Power BI", "DAX", "Power Query", "SQL", "BigQuery", "Python", "Excel"],
@@ -60,4 +62,4 @@ guilherme = {
   <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Guilherme1ss/Guilherme1ss/output/github-contribution-grid-snake.svg">
 </picture>
 
-📫 [LinkedIn](https://br.linkedin.com/in/guilherme-ferreira-0a38aa113) · [e-mail](mailto:guilherme.ferreira1ss@gmail.com) · portfólio em breve
+📫 [LinkedIn](https://br.linkedin.com/in/guilherme-ferreira-0a38aa113) · [e-mail](mailto:guilherme.ferreira1ss@gmail.com) · [portfólio](https://guilherme1ss.github.io)
